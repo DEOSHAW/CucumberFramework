@@ -8,7 +8,7 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
     features = "src/test/resources/features",
     glue = {"stepDefinition", "hook"},
-    tags = "@itf",
+    tags = "@pspb",
     dryRun = false,
     plugin = {
         "pretty",
